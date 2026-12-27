@@ -1,12 +1,15 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.2] - 2026-12-27
 
 ### Changed
 
 - The desktop sidebar can be collapsed to icons with a menu button, which gives the content more space.
 - New look: light sidebar, blue accent, Inter font, status counts in one row and a denser asset table.
 - Tidier sidebar: the menu button stays in place when the sidebar collapses, and a line separates "Log out".
+- Tests run on GitHub Actions with PHP 8.3 and 8.4.
+
+No database or `.env` changes. See "Updating" in the README.
 
 ## [0.1.1] - 2026-12-27
 

@@ -61,4 +61,3 @@ Decisions made for v0.1 where the brief left room.
 
 - Styles are one plain CSS file, so there is no build step. The font (Inter, Latin characters only, SIL Open Font License) is bundled, so pages load nothing from other sites.
 - `php artisan migrate --seed` adds sample assets but no admin, so there is never a default password.
-- The copyright line in `LICENSE` uses "Expiry Reminder contributors". Replace it with your own name if you prefer.

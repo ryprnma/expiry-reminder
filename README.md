@@ -1,5 +1,7 @@
 # Expiry Reminder
 
+[![Tests](https://github.com/ryprnma/expiry-reminder/actions/workflows/tests.yml/badge.svg)](https://github.com/ryprnma/expiry-reminder/actions/workflows/tests.yml)
+
 A small self-hosted web app that tracks when SSL certificates, domains and subscriptions expire, and reminds you on Telegram before they do.
 
 Made for small IT teams, freelancers and agencies. It needs only PHP and SQLite: no Docker, no Node.js and no database server.
