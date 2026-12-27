@@ -1,0 +1,5 @@
+# Minimal config so certificates can be generated on Windows, where PHP often
+# has no default openssl.cnf.
+[req]
+distinguished_name = dn
+[dn]
